@@ -13,6 +13,7 @@ Legal-Studies-Projects-And-Assignments: LGST; BGMT; COMM; Other.
 - You can also find my Technical Writing projects repository here: [UMGC Technical Writing and PACE](https://github.com/VictoriaRaven/Technical-Writing-Advanced-Projects)
 - You can also find my NASA NCAS related to My Community college and how it also correlates to government. My repo is here: [VictoriaRaven's NASA NCAS Experience Community College 2022](https://github.com/VictoriaRaven/NCAS-NASA-missions-personal-CC)
 - While doing a Law minor, I did some Legal Studies IRAC Python Application from scratch: [VictoriaRaven's Legal Studies IRAC Python App](https://github.com/VictoriaRaven/Legal-Studies-IRAC-Python-Generator)
+- This is also my Community College Assignments related to my college degrees... [VictoriaRaven's CCC Assignments 2019-2023 Calculus1-4,Physics1-3,English,Music,Other](https://github.com/VictoriaRaven/NOCCCD-Calculus1-to-4-Physics1-to-3-Or-Other-CCC-Assignments-2019-to-2023)
 
 ### Independent Study & Professional Development
 In addition to my formal academic coursework, I use publicly accessible educational resources to pursue supplemental educational opportunities, strengthening specialized knowledge and broadening my knowledge of other disciplines, including counterintelligence, cybersecurity awareness, information security, national security, government security practices, cybersecurity investigations, digital forensics, cyber intelligence, digital asset investigations, insider threat analysis, and reverse engineering.
